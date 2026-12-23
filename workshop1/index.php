@@ -32,7 +32,6 @@
 
   <!-- PAGE LAYOUT (Grid: main + sidebar) -->
   <div class="page-layout">
-
     <main>
 
       <!-- WELCOME -->
