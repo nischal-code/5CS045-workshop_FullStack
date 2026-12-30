@@ -25,10 +25,10 @@
         <li><a href="/~np06cs4s260007/workshops/week5/delete.php">Delete Courses</a></li>
         <?php 
         if (!isset($_SESSION['user_id'])) {
-          echo "<li><a href='/login.php'>LogIn</a></li>
-        <li><a href='/register.php'>Sign Up</a></li>";
+          echo "<li><a href='/~np06cs4s260007/workshops/week5/login.php'>LogIn</a></li>
+        <li><a href='/~np06cs4s260007/workshops/week5/register.php'>Sign Up</a></li>";
         }else{
-          echo "<li><a href='/logout.php'>Logout</a></li>";
+          echo "<li><a href='/~np06cs4s260007/workshops/week5/logout.php'>Logout</a></li>";
         }
         ?>
         
