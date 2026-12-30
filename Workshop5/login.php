@@ -1,0 +1,33 @@
+<?php
+require 'session_config.php';
+require 'config.php';
+$error = '';
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+// find the user
+$stmt = $pdo->prepare('SELECT * FROM users WHERE username = ?');
+$stmt->execute([trim($_POST['username'] ?? '')]);
+$user = $stmt->fetch();
+// correct password? then log in
+if ($user && password_verify($_POST['password'] ?? '', $user['password'])) {
+session_regenerate_id(true);
+$_SESSION['user_id'] = $user['id'];
+$_SESSION['username'] = $user['username'];
+header('Location: index.php');
+exit;
+}
+$error = 'Incorrect username or password.';
+}
+?>
+<?php require "Header.php"; ?>
+<?php if ($error): ?>
+<p><?= htmlspecialchars($error) ?></p>
+<?php endif; ?>
+<div style="height: 80vh;display: flex; justify-content: center; align-items: center; flex-direction: column;">
+	<h1>Log In to you Account</h1>
+	<form method="post">
+<input type="text" name="username" placeholder="Username">
+<input type="password" name="password" placeholder="Password">
+<button type="submit">Login</button>
+</form>
+</div>
+<?php require "footer.php"; ?>
