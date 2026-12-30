@@ -7,7 +7,7 @@
   <link rel="stylesheet" type="text/css" href="style.css">
 </head>
 <body>
-  <header class="site-header">
+  <header class="site-header" style="width: 100vw">
     <div class="brand">
       <img src="https://picsum.photos/seed/himal-logo/80/80" alt="Himal Learn logo, a small mountain peak" class="logo">
       <div>
@@ -18,12 +18,11 @@
 
     <nav class="main-nav" aria-label="Main navigation">
       <ul>
-        <li><a href="/">Home</a></li>
-        <li><a href="#courses">Courses</a></li>
-        <li><a href="/add.php">Add Courses</a></li>
-        <li><a href="/edit.php">Edit Courses</a></li>
-        <li><a href="/delete.php">Delete Courses</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="/~np06cs4s260007/workshops/week4/">Home</a></li>
+        <li><a href="/~np06cs4s260007/workshops/week4/add.php">Add Courses</a></li>
+        <li><a href="/~np06cs4s260007/workshops/week4/courses.php">Filter Courses</a></li>
+        <li><a href="/~np06cs4s260007/workshops/week4/edit.php">Edit Courses</a></li>
+        <li><a href="/~np06cs4s260007/workshops/week4/delete.php">Delete Courses</a></li>
       </ul>
     </nav>
   </header>
